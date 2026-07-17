@@ -1,0 +1,14 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+*.py[cod]
+*.sqlite3
+.DS_Store
+.env*
+!.env.production.example
+backups
+data
+evaluations
+tests
+work

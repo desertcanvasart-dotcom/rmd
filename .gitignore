@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.benchmarks/
+.coverage
+htmlcov/
+*.py[cod]
+.DS_Store
+data/
+backups/
+output/
+outputs/
+tmp/
+work/
+.env
+.env.*
+!.env.production.example
